@@ -1,0 +1,53 @@
+<mvc:View
+    controllerName="project1.controller.Home"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page id="_IDGenPage3" title="Home">
+
+        <content>
+
+            <FlexBox id="_IDGenFlexBox1"
+                height="100%"
+                alignItems="Center"
+                justifyContent="Center">
+
+                <VBox id="_IDGenVBox1"
+                    width="300px"
+                    alignItems="Center"
+                    class="sapUiSmallMargin">
+
+                    <Title id="_IDGenTitle1"
+                        text="Select Your Role Page"
+                        level="H2"
+                        textAlign="Center"/>
+
+                    <Button id="_IDGenButton"
+                        text="Admin"
+                        type="Emphasized"
+                        press="goAdmin"
+                        width="200px"
+                        class="sapUiSmallMarginTop"/>
+
+                    <Button id="_IDGenButton2"
+                        text="Manager"
+                        press="goManager"
+                        width="200px"
+                        class="sapUiSmallMarginTop"/>
+
+                    <Button id="_IDGenButton3"
+                        text="User"
+                        press="goUser"
+                        width="200px"
+                        class="sapUiSmallMarginTop"/>
+                    <Button text="Logout" press="onLogout" type="Reject"/>
+
+                </VBox>
+
+            </FlexBox>
+
+        </content>
+
+    </Page>
+
+</mvc:View>

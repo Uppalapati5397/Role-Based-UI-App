@@ -1,0 +1,37 @@
+<mvc:View
+    controllerName="project1.controller.Manager"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page title="Manager Dashboard">
+
+        <content>
+
+            <VBox class="sapUiSmallMargin">
+
+                <Title text="Edit User Password" level="H2"/>
+
+                <Label text="Username"/>
+                <Input
+                    id="editUser"
+                    placeholder="Enter Username to Edit"/>
+
+                <Label text="New Password"/>
+                <Input
+                    id="editPass"
+                    type="Password"
+                    placeholder="Enter New Password"/>
+
+                <Button
+                    text="Update Password"
+                    type="Emphasized"
+                    press="onUpdatePassword"
+                    class="sapUiSmallMarginTop"/>
+
+            </VBox>
+
+        </content>
+
+    </Page>
+
+</mvc:View>

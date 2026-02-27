@@ -1,0 +1,24 @@
+<mvc:View
+    controllerName="project1.controller.User"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page id="_IDGenPage2" title="User Page">
+
+        <content>
+
+            <VBox id="_IDGenVBox4"
+                alignItems="Center"
+                class="sapUiSmallMargin">
+
+                <Title id="_IDGenTitle3" text="Welcome User"/>
+
+                <Text id="_IDGenText" text="You have View Only Access"/>
+
+            </VBox>
+
+        </content>
+
+    </Page>
+
+</mvc:View>

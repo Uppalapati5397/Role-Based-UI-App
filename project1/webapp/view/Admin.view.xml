@@ -1,0 +1,35 @@
+<mvc:View
+    controllerName="project1.controller.Admin"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+    <Page title="Admin Dashboard">
+
+        <VBox class="sapUiSmallMargin" spacing="15px">
+
+            <!-- Create User Section -->
+            <Title text="Create User" level="H3"/>
+
+            <Input id="newUser" placeholder="Username"/>
+            <Input id="newPass" placeholder="Password"/>
+
+            <Select id="roleSelect">
+                <core:Item key="MANAGER" text="Manager"/>
+                <core:Item key="USER" text="User"/>
+            </Select>
+
+            <Button text="Create User" type="Emphasized" press="onCreateUser"/>
+
+            <!-- Delete User Section -->
+            <Title text="Delete User" level="H3" class="sapUiMediumMarginTop"/>
+
+            <Input id="deleteUser" placeholder="Enter Username to Delete"/>
+
+            <Button text="Delete User" type="Negative" press="onDeleteUser"/>
+
+        </VBox>
+
+    </Page>
+
+</mvc:View>

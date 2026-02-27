@@ -1,0 +1,66 @@
+{
+  "_version": "1.81.0",
+
+  "sap.app": {
+    "id": "project1",
+    "type": "application",
+    "title": "Role Based Login App"
+  },
+
+  "sap.ui": {
+    "technology": "UI5"
+  },
+
+  "sap.ui5": {
+
+    "rootView": {
+      "viewName": "project1.view.App",
+      "type": "XML",
+      "id": "app",
+      "async": true
+    },
+
+    "dependencies": {
+      "minUI5Version": "1.120.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+
+    "models": {
+      "users": {
+        "type": "sap.ui.model.json.JSONModel",
+        "uri": "model/users.json"
+      }
+    },
+
+    "routing": {
+
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "viewType": "XML",
+        "viewPath": "project1.view",
+        "controlId": "app",
+        "controlAggregation": "pages",
+        "async": true
+      },
+
+      "routes": [
+        { "pattern": "", "name": "Login", "target": "Login" },
+        { "pattern": "Home", "name": "Home", "target": "Home" },
+        { "pattern": "Admin", "name": "Admin", "target": "Admin" },
+        { "pattern": "Manager", "name": "Manager", "target": "Manager" },
+        { "pattern": "User", "name": "User", "target": "User" }
+      ],
+
+      "targets": {
+        "Login": { "viewName": "Login" },
+        "Home": { "viewName": "Home" },
+        "Admin": { "viewName": "Admin" },
+        "Manager": { "viewName": "Manager" },
+        "User": { "viewName": "User" }
+      }
+    }
+  }
+}
